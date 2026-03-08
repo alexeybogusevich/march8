@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Для Эвелины ❤️</title>
+  <meta name="description" content="С 8 марта, Эвелина ❤️" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="floating-hearts" aria-hidden="true"></div>
+
+  <section class="intro" id="intro">
+    <div class="stars"></div>
+    <div class="intro-inner">
+      <p class="eyebrow">для тебя, Эвелина</p>
+      <button class="gift-button" id="openGift" aria-label="Открыть подарок">
+        <span class="gift-box">
+          <span class="gift-lid"></span>
+          <span class="gift-body"></span>
+          <span class="gift-ribbon gift-ribbon-v"></span>
+          <span class="gift-ribbon gift-ribbon-h"></span>
+        </span>
+      </button>
+      <p class="intro-hint">Нажми на подарок ✨</p>
+    </div>
+  </section>
+
+  <main id="mainContent" class="hidden">
+    <section class="hero section section-soft">
+      <div class="hero-media reveal">
+        <img src="assets/photos/hero-daisies.jpg" alt="Леша и Эвелина с ромашками" />
+      </div>
+      <div class="hero-copy reveal delay-1">
+        <p class="eyebrow light">8 марта 2026</p>
+        <h1>Эвелина,<br><span>я тебя люблю ❤️</span></h1>
+        <p class="hero-text">Каждый день рядом с тобой — лучшая часть моей жизни.</p>
+        <p class="hero-subtext">С <strong>7 июня 2025</strong> началась самая красивая история.</p>
+        <div class="hero-actions">
+          <button id="musicToggle" class="pill-button">▶ Включить музыку</button>
+          <a href="#memories" class="ghost-link">Листай вниз ↓</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="memories section" id="memories">
+      <div class="section-heading reveal">
+        <p class="eyebrow rose">Наши воспоминания</p>
+        <h2>Самые красивые моменты — это моменты с тобой</h2>
+      </div>
+      <div class="memory-grid">
+        <figure class="memory-card reveal"><img src="assets/photos/elevator.jpg" alt="Вы вместе в лифте" /><figcaption>Каждый обычный день рядом с тобой становится особенным</figcaption></figure>
+        <figure class="memory-card reveal delay-1"><img src="assets/photos/lou-lou.jpg" alt="Фото из LOU LOU" /><figcaption>Теплые вечера, которые хочется проживать снова и снова</figcaption></figure>
+        <figure class="memory-card reveal delay-2"><img src="assets/photos/car-smile.jpg" alt="Вы в машине" /><figcaption>Когда ты рядом — мне больше ничего не нужно</figcaption></figure>
+        <figure class="memory-card reveal"><img src="assets/photos/halloween.jpg" alt="Букет и вы вместе" /><figcaption>Ты — самая нежная часть всех моих воспоминаний</figcaption></figure>
+        <figure class="memory-card reveal delay-1"><img src="assets/photos/snow-dog.jpg" alt="Вы в снегу с собакой" /><figcaption>Любое место становится любимым, если в нем есть ты</figcaption></figure>
+        <figure class="memory-card reveal delay-2"><img src="assets/photos/gym.jpg" alt="Вы в спортзале" /><figcaption>Мне нравится даже просто смотреть на тебя и улыбаться</figcaption></figure>
+        <figure class="memory-card reveal"><img src="assets/photos/mirror-cozy.jpg" alt="Уютное зеркало" /><figcaption>Ты делаешь все вокруг мягче, красивее и теплее</figcaption></figure>
+        <figure class="memory-card reveal delay-1"><img src="assets/photos/red-room.jpg" alt="Красная комната" /><figcaption>Ты — мой fire, мой heartbeat, мой любимый человек</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="reasons section section-soft">
+      <div class="section-heading reveal">
+        <p class="eyebrow rose">100 причин</p>
+        <h2>100 причин, почему я люблю тебя</h2>
+        <p>Нажимай на карточки — они будут оживать 💗</p>
+      </div>
+      <div class="reasons-grid" id="reasonsGrid"></div>
+      <div class="reason-photo reveal" id="reasonPhotoCard">
+        <img id="reasonPhoto" src="assets/photos/hoverla.jpg" alt="Ваше фото" />
+        <p id="reasonCaption">Ты моё счастье, радость, любовь, мой crime partner!</p>
+      </div>
+    </section>
+
+    <section class="place section" id="place">
+      <div class="section-heading reveal">
+        <p class="eyebrow rose">Место, где всё началось</p>
+        <h2>LOU LOU — Одесса</h2>
+        <p>Здесь началась наша история ❤️</p>
+      </div>
+      <div class="place-layout">
+        <div class="map-card reveal">
+          <div class="map-surface">
+            <div class="map-line line-1"></div>
+            <div class="map-line line-2"></div>
+            <div class="map-line line-3"></div>
+            <div class="map-line line-4"></div>
+            <button class="map-pin" id="mapPin" aria-label="Открыть воспоминание о LOU LOU">
+              <span>📍</span>
+            </button>
+            <div class="place-popup" id="placePopup">
+              <p class="popup-title">7 июня 2025</p>
+              <p>В LOU LOU началась наша история, и с того дня мое сердце навсегда с тобой.</p>
+              <a class="popup-link" href="https://www.google.com/maps/search/LOU+LOU+Odessa" target="_blank" rel="noreferrer">Открыть место ↗</a>
+            </div>
+          </div>
+        </div>
+        <figure class="place-photo reveal delay-1">
+          <img src="assets/photos/flowers.jpg" alt="Вы в LOU LOU" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="time section section-gradient" id="timeOfDay">
+      <div class="section-heading reveal light-heading">
+        <p class="eyebrow light">Во все моменты дня</p>
+        <h2>Мне хорошо с тобой и утром, и днем, и вечером, и ночью</h2>
+      </div>
+      <div class="time-switcher reveal">
+        <button class="time-tab active" data-time="morning">☀️ Утро</button>
+        <button class="time-tab" data-time="day">🌤 День</button>
+        <button class="time-tab" data-time="evening">🌇 Вечер</button>
+        <button class="time-tab" data-time="night">🌙 Ночь</button>
+      </div>
+      <div class="time-card reveal delay-1">
+        <p class="time-label" id="timeLabel">утро</p>
+        <h3 id="timeTitle">Просыпаться и знать, что ты есть у меня — уже счастье</h3>
+        <p id="timeText">Ты делаешь каждое мое утро добрее, теплее и светлее.</p>
+      </div>
+    </section>
+
+    <section class="letter section">
+      <div class="section-heading reveal">
+        <p class="eyebrow rose">Письмо для тебя</p>
+        <h2>Открой конверт</h2>
+      </div>
+      <div class="letter-stage reveal">
+        <button class="envelope" id="envelopeButton" aria-label="Открыть письмо">
+          <span class="envelope-back"></span>
+          <span class="envelope-flap"></span>
+          <span class="envelope-front"></span>
+        </button>
+        <article class="letter-card" id="letterCard">
+          <p><strong>Моя Эвелина,</strong></p>
+          <p>Каждый день рядом с тобой — это подарок.</p>
+          <p>Ты моя любовь, моя радость и самое лучшее, что произошло в моей жизни.</p>
+          <p>Спасибо тебе за твою нежность, твою красоту, твою доброту, твою поддержку и за то, что ты есть.</p>
+          <p>Я очень хочу, чтобы ты улыбалась как можно чаще — и я всегда буду стараться быть причиной этой улыбки.</p>
+          <p class="signature">С любовью,<br>твой Леша ❤️</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="finale section section-soft">
+      <div class="finale-card reveal">
+        <div class="finale-photo">
+          <img src="assets/photos/field-daisies.jpg" alt="Леша и Эвелина" />
+        </div>
+        <div class="finale-copy">
+          <p class="eyebrow rose">для самой любимой</p>
+          <h2>С 8 марта, любимая ❤️</h2>
+          <p>Пусть в твоей жизни будет как можно больше цветов, улыбок, тепла и счастливых дней. А я очень постараюсь сделать так, чтобы всего этого у тебя было еще больше.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <audio id="bgMusic" preload="auto" loop>
+    <source src="assets/music/heartbeat.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
